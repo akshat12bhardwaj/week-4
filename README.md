@@ -1,5 +1,23 @@
 # Week 4 – Intermediate JavaScript
 
+[Browse the full learning roadmap](https://github.com/akshat12bhardwaj/week-1-).
+
+
+## Week 4 project index
+
+| Exercise | What it demonstrates |
+| --- | --- |
+| [Student directory](./prj%201/index.html) | Creates DOM elements from user records. |
+| [Product filter](./prj%202/index.html) | Filters a bread catalogue and renders matching items. |
+| [User card generator](./prj%203/index.html) | Builds a profile card from an object. |
+| [Movie search and sort](./prj%204/index.html) | Filters and reorders a small local dataset. |
+| [Expense summary](./prj%205/index.html) | Calculates and displays expense totals and category summaries. |
+| [Employee directory](./prj%206/index.html) | Maps records to cards and filters the rendered list. |
+
+Download or clone this week's repository and open the linked HTML file in a browser. Use a local static server if a browser restricts loading an asset.
+
+## Original learning notes
+
 This week focuses on strengthening core JavaScript concepts by building dynamic web applications. The goal is to gain hands-on experience with arrays, objects, higher-order array methods, template literals, and DOM manipulation while creating interactive user interfaces.
 
 ## Topics Covered
